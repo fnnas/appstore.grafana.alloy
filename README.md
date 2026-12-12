@@ -7,7 +7,7 @@
 
 ## 打包
 
-当前打包 Grafana Alloy **v1.21.3**，应用包版本为 **1.21.3-1**，支持 amd64 和 arm64。
+当前打包 Grafana Alloy **v1.22.0**，应用包版本为 **1.22.0-1**，支持 amd64 和 arm64。
 
 在 GitHub Actions 中手动运行 `Test Release` 工作流即可构建；勾选 `make_release` 会同时创建预发布并上传应用包。构建时会使用官方 `SHA256SUMS` 校验下载的二进制压缩包。
 
